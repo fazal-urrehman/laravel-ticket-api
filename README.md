@@ -1,5 +1,13 @@
 # Laravel Ticket API
 
+<!-- FAZAL-VISUALS-START -->
+
+![Project overview](docs/portfolio-visuals/cover.png)
+
+![Conceptual architecture diagram](docs/portfolio-visuals/architecture.png)
+
+<!-- FAZAL-VISUALS-END -->
+
 **Laravel 13 · PHP 8.4+ · MySQL · Sanctum**
 
 A backend portfolio demonstration of a private, owner-scoped support ticket API. No frontend or external services are required. Each authenticated user can access only their own tickets.
