@@ -1,5 +1,7 @@
 # Laravel Ticket API
 
+[![CI](https://github.com/fazal-urrehman/laravel-ticket-api/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/fazal-urrehman/laravel-ticket-api/actions/workflows/tests.yml)
+
 <!-- FAZAL-VISUALS-START -->
 
 ![Project overview](docs/portfolio-visuals/cover.png)
